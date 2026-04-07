@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\laboratorio\\Personaje animado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96B80F89-5BCC-E29B-F4DE-ADCA38AD145B}|Assembly-CSharp.csproj|c:\\users\\laboratorio\\personaje animado\\assets\\playercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96B80F89-5BCC-E29B-F4DE-ADCA38AD145B}|Assembly-CSharp.csproj|solutionrelative:assets\\playercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerControl.cs",
+              "DocumentMoniker": "C:\\Users\\laboratorio\\Personaje animado\\Assets\\PlayerControl.cs",
+              "RelativeDocumentMoniker": "Assets\\PlayerControl.cs",
+              "ToolTip": "C:\\Users\\laboratorio\\Personaje animado\\Assets\\PlayerControl.cs",
+              "RelativeToolTip": "Assets\\PlayerControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T22:09:16.587Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
